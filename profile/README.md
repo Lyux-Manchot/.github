@@ -12,17 +12,6 @@ LyuX est un écosystème complet pensé pour les établissements scolaires : un 
 | [**lyux-desktop**](https://github.com/Luux-Manchot/lyux-desktop) | Postes clients : KDE Plasma, SDDM, OOBE, Veyon, profils Kiosk et applications bureau (Welcome, Station, Report, Enrollment) | [Wiki](https://github.com/Luux-Manchot/lyux-desktop/wiki) | [Issues](https://github.com/Luux-Manchot/lyux-desktop/issues) |
 | [**lyux-os-builder**](https://github.com/Luux-Manchot/lyux-os-builder) | Générateur d'ISO universelle, SquashFS, Calamares, clé USB OOBE | [Wiki](https://github.com/Luux-Manchot/lyux-os-builder/wiki) | [Issues](https://github.com/Luux-Manchot/lyux-os-builder/issues) |
 
-## 📚 Documentation
-
-Le **wiki historique** reste consultable sur [Luux-Manchot/LyuX/wiki](https://github.com/Luux-Manchot/LyuX/wiki). Son contenu sera progressivement réparti dans le wiki de chaque dépôt spécialisé, avec des liens croisés entre les pages.
-
-La [roadmap](https://github.com/Luux-Manchot/LyuX/wiki/Roadmap) et la [feuille de route des issues](https://github.com/Luux-Manchot/LyuX/issues) sont les points de suivi transitoires.
-
-## 🚀 Démarrage rapide
-
-- Lancer le portail **LyuX Hub** : `http://localhost:8000`
-- Depuis Windows : double-clic sur `lyux-desktop/applications/Lancer-LyuX.bat`
-- Déployer un poste : clé USB universelle générée par `lyux-os-builder`, choix de la salle puis enrôlement OTP.
 
 ## 🤝 Contribution
 
